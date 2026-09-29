@@ -36,6 +36,7 @@ Revise and resubmit, *American Economic Journal: Applied Economics*
 <br>
 
 "[Global Financial Transparency and Offshore Wealth Accumulation](/assets/AJLZ2026.pdf)" (with Annette Alstadsaeter, Niels Johannesen and Gabriel Zucman)  
+<sub> [ProMarket](https://www.promarket.org/2026/09/29/financial-transparency-reduces-the-accumulation-of-offshore-fortunes/)  </sub>
 
 &nbsp; 
 
